@@ -1,0 +1,296 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body.dashboard-page {
+    background: #f4f7fc;
+    min-height: 100vh;
+    display: block;
+    color: #334155;
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(120deg, #1e40af, #2563eb);
+    color: white;
+    padding: 23px 45px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.navbar h2 {
+    font-size: 23px;
+    letter-spacing: 0.5px;
+}
+
+/* KONTEN */
+.dashboard-content {
+    padding: 40px 45px;
+    max-width: 1350px;
+    margin: auto;
+}
+
+.dashboard-content h2 {
+    font-size: 25px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.dashboard-content p {
+    line-height: 1.6;
+}
+
+/* CARD */
+.dashboard-card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    margin-top: 22px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+    border: 1px solid #e8edf5;
+}
+
+.dashboard-card h3 {
+    color: #1e40af;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* LINK */
+.dashboard-card a,
+.dashboard-content a {
+    display: inline-block;
+    color: #2563eb;
+    text-decoration: none;
+    margin-top: 10px;
+    margin-right: 12px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.dashboard-card a:hover,
+.dashboard-content a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+/* FORM */
+.dashboard-card label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.dashboard-card input,
+.dashboard-card select,
+.dashboard-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    margin-bottom: 16px;
+    outline: none;
+}
+
+.dashboard-card input:focus,
+.dashboard-card select:focus,
+.dashboard-card textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.dashboard-card textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* BUTTON */
+.dashboard-card button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.dashboard-card button:hover {
+    background: #1d4ed8;
+}
+
+/* TABLE */
+.tabel-data {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.tabel-data th,
+.tabel-data td {
+    padding: 14px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+.tabel-data th {
+    background: #1e40af;
+    color: white;
+}
+
+.tabel-data tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.tabel-data tr:hover {
+    background: #eff6ff;
+}
+
+/* LOGOUT */
+.logout {
+    display: inline-block;
+    margin-top: 22px;
+    background: #dc2626;
+    color: white !important;
+    padding: 11px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.logout:hover {
+    background: #b91c1c;
+    text-decoration: none !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .dashboard-content {
+        padding: 22px;
+    }
+
+    .navbar {
+        padding: 20px 22px;
+    }
+
+    .dashboard-card {
+        overflow-x: auto;
+    }
+
+    .tabel-data {
+        min-width: 650px;
+        
+}
+        
+    }
+
+/* MENU DASHBOARD */
+.dashboard-card a {
+    display: inline-block;
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 11px 16px;
+    margin-top: 10px;
+    margin-right: 8px;
+    border-radius: 7px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.dashboard-card a:hover {
+    background: #dbeafe;
+    color: #1e40af;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* EFEK CARD */
+.dashboard-card {
+    transition: 0.2s;
+}
+
+.dashboard-card:hover {
+    box-shadow: 0 7px 20px rgba(15, 23, 42, 0.09);
+}
+
+/* STATISTIK DASHBOARD */
+.stat-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.stat-box {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.stat-box h3 {
+    font-size: 15px;
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+.stat-box p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #1e40af;
+}
+
+@media (max-width: 768px) {
+    .stat-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* LABEL STATUS PENGADUAN */
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-menunggu {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-diproses {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.status-selesai {
+    background: #dcfce7;
+    color: #166534;
+}
+
+/* TOMBOL DETAIL */
+.btn-detail {
+    display: inline-block;
+    background: #2563eb;
+    color: white !important;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none !important;
+    font-size: 13px;
+}
+
+.btn-detail:hover {
+    background: #1d4ed8;
+}
